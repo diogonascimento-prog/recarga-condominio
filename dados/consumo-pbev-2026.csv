@@ -1,7 +1,9 @@
-# Consumo energético oficial (Inmetro PBEV 2026). kWh/km = MJ/km ÷ 3,6. Bateria e carregador de bordo AC: dados dos fabricantes.
-modelo,mj_km,kwh_km,bateria_kwh,carregador_ac_kw
-BYD Dolphin Mini,0.39,0.1083,29.5,6.6
-BYD Dolphin,0.42,0.1167,44,7
-BYD Yuan Plus,0.56,0.1556,49.9,7
-BYD Seal,0.62,0.1722,61,11
-Volvo EX30,0.52,0.1444,49,11
+# MJ/km e autonomia: Inmetro PBEV, tabela de 09/12/2026. kwh_km_uso_real = MJ/km ÷ 3,6 ÷ 0,7. Bateria e carregador: BYD Brasil e Canal VE.
+modelo,mj_km,kwh_km_uso_real,autonomia_km,bateria_kwh,carregador_ac_kw
+BYD Dolphin Mini GL,0.39,0.1548,224,30.08,6.6
+BYD Dolphin GS,0.42,0.1667,291,44.9,6.6
+Chevrolet Spark EUV Activ,0.5,0.1984,258,42,6.6
+GWM Ora 5,0.49,0.1944,349,58.3,11
+BYD Seal AWD GS,0.62,0.2460,372,82.56,6.6
+Geely EX2,0.39,0.1548,289,39,6.6
+Omoda E5,0.51,0.2024,345,61.1,9.9
