@@ -1,0 +1,9 @@
+# Tarifas de aplicação Copel-DIS sem tributos (TUSD + TE). REH ANEEL nº 3.592/2026, vigência a partir de 24/06/2026. Fonte: ANEEL Dados Abertos.
+subgrupo,posto,unidade,valor
+B1,convencional,R$/kWh,0.76802
+B1,branca fora de ponta,R$/kWh,0.63404
+B1,branca intermediário,R$/kWh,0.91343
+B1,branca ponta,R$/kWh,1.37262
+A4 Verde,demanda,R$/kW,25.33
+A4 Verde,energia fora de ponta,R$/kWh,0.44234
+A4 Verde,energia ponta,R$/kWh,1.93894

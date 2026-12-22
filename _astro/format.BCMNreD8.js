@@ -1,0 +1,1 @@
+var e=(e,t=0)=>Number(e).toLocaleString(`pt-BR`,{minimumFractionDigits:t,maximumFractionDigits:t}),t=(t,n=2)=>`R$ ${e(t,n)}`;export{e as n,t};
